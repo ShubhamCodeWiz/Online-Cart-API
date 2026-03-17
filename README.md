@@ -29,18 +29,16 @@ This project provides a clean backend architecture to handle these core operatio
 
 ## ⚙️ Architecture
 
-```mermaid
 flowchart TD
-    A[Client / Frontend] --> B[FastAPI Backend]
-    B --> C[Authentication Layer (JWT)]
-    B --> D[Business Logic Layer]
-    D --> E[Cart Service]
-    D --> F[Order Service]
-    D --> G[Product Service]
-    E --> H[PostgreSQL Database]
+    A["Client / Frontend"] --> B["FastAPI Backend"]
+    B --> C["Authentication Layer - JWT"]
+    B --> D["Business Logic Layer"]
+    D --> E["Cart Service"]
+    D --> F["Order Service"]
+    D --> G["Product Service"]
+    E --> H["PostgreSQL Database"]
     F --> H
     G --> H
-```
 
 🧩 Features
 

@@ -28,7 +28,7 @@ This project provides a clean backend architecture to handle these core operatio
 ---
 
 ## ⚙️ Architecture
-
+```mermaid
 flowchart TD
     A["Client / Frontend"] --> B["FastAPI Backend"]
     B --> C["Authentication Layer - JWT"]
@@ -39,7 +39,7 @@ flowchart TD
     E --> H["PostgreSQL Database"]
     F --> H
     G --> H
-
+```
 🧩 Features
 
 🔐 JWT-based authentication (Access & Refresh tokens)
